@@ -2,9 +2,7 @@
 set -euo pipefail
 
 notebooks=(
-    "knn.ipynb"
-    "logistic_regression.ipynb"
-    "decision_trees.ipynb"
+    "supervised_DL.ipynb"
     "unsupervised_DL.ipynb"
     teacher-student_DL.ipynb
 )
