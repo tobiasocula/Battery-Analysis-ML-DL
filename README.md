@@ -1,11 +1,7 @@
 # Machine- and Deep learning application for battery degradation dataset
 
 Assignment for university course on machine learning.
-The goal is to predict the ```degradation_status``` labels based on the other features, and excluding 
-
--remaining_useful_cycles
--remaining_useful_efc
--state_of_health_pct
+The goal is to predict the ```degradation_status``` labels based on the other features, and excluding   ```remaining_useful_cycles```, ```remaining_useful_efc``` and ```state_of_health_pct```
 
 ## Reports
 
